@@ -1,0 +1,14 @@
+{
+  "name": "QuestChain",
+  "description": "QuestChain is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://939af81e-12a3-4e31-9175-0ef4d679dedd.vercel.app",
+  "properties": {
+    "app": {
+      "name": "QuestChain",
+      "description": "QuestChain is a Base Mini App built with Zara.",
+      "url": "https://939af81e-12a3-4e31-9175-0ef4d679dedd.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

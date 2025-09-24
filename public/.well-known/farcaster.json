@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "QuestChain",
+    "subtitle": "Built with Zara",
+    "description": "QuestChain is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://939af81e12a34e3191750ef4d679dedd-n4wt.vercel.app",
+    "splashImageUrl": "https://939af81e12a34e3191750ef4d679dedd-n4wt.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://939af81e12a34e3191750ef4d679dedd-n4wt.vercel.app/image.png",
+    "tagline": "QuestChain",
+    "screenshotUrls": [
+      "https://939af81e12a34e3191750ef4d679dedd-n4wt.vercel.app/screenshot.png",
+      "https://939af81e12a34e3191750ef4d679dedd-n4wt.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://939af81e12a34e3191750ef4d679dedd-n4wt.vercel.app/api/webhook"
+  }
+}
